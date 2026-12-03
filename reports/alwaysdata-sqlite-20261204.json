@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "storage": "file SQLite",
+  "transaction_mode": "IMMEDIATE",
+  "parallel_requests": 2,
+  "same_operation_returned": true,
+  "operation_count": 1,
+  "amount": "45.67",
+  "test_database": "isolated_temporary_database_removed"
+}

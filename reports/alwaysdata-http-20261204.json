@@ -1,0 +1,38 @@
+{
+  "/": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "hsts": "max-age=3600"
+  },
+  "/health/live/": {
+    "status": 200,
+    "content_type": "application/json",
+    "hsts": "max-age=3600"
+  },
+  "/health/ready/": {
+    "status": 200,
+    "content_type": "application/json",
+    "hsts": "max-age=3600"
+  },
+  "/.local/alwaysdata.json": {
+    "status": 404
+  },
+  "/db.sqlite3": {
+    "status": 404
+  },
+  "/config/settings.py": {
+    "status": 404
+  },
+  "/deploy/alwaysdata_wsgi.py": {
+    "status": 404
+  },
+  "csv_export": {
+    "rows": 2,
+    "selected_operation_only": true,
+    "amount": "123.45"
+  },
+  "pdf_export": {
+    "valid_magic": true,
+    "bytes": 49099
+  }
+}

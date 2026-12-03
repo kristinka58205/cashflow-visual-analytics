@@ -1,0 +1,26 @@
+{
+  "url": "https://kristinka58205.alwaysdata.net/",
+  "browser": "ChatGPT in-app browser",
+  "status": "passed",
+  "checks": [
+    "finance_login_https_csrf",
+    "switch_to_shared_organization",
+    "create_simulated_income_123_45",
+    "filter_selected_operation",
+    "download_filtered_csv",
+    "analytics_exact_amounts",
+    "download_pdf",
+    "viewer_login",
+    "viewer_shared_organization_read",
+    "viewer_write_route_403"
+  ],
+  "local_suite": {
+    "tests": 110,
+    "passed": 109,
+    "skipped": 1,
+    "skip_reason": "PostgreSQL-only test; SQLite concurrency tested separately on server"
+  },
+  "limits": [
+    "Deployment acceptance does not repeat all local scenarios or every browser."
+  ]
+}

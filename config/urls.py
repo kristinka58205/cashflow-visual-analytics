@@ -1,5 +1,6 @@
 from django.contrib import admin
 from django.urls import include, path
+from config.health import live, ready
 from cashflow import views
 from cashflow.exports import transaction_export
 from cashflow import budgets
@@ -36,6 +37,8 @@ from cashflow.positions import positions
 from cashflow import saved_views
 
 urlpatterns = [
+    path("health/live/", live, name="health_live"),
+    path("health/ready/", ready, name="health_ready"),
     path("operations/saved/", saved_views.saved_view_list, name="saved_view_list"),
     path("operations/saved/save/", saved_views.saved_view_save, name="saved_view_save"),
     path("operations/saved/<int:pk>/", saved_views.saved_view_open, name="saved_view_open"),

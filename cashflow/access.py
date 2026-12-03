@@ -78,6 +78,7 @@ def write_scope(user, scope=None):
     if scope.user.pk != user.pk:
         raise PermissionDenied
     with transaction.atomic():
+        # В SQLite BEGIN IMMEDIATE сериализует запись; в PostgreSQL — блокировки строк.
         # Изменения состава команды также сначала блокируют организацию.
         if scope.organization:
             organization = Organization.objects.select_for_update().get(pk=scope.organization_id)

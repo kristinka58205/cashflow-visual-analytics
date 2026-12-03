@@ -7,3 +7,4 @@ psycopg-binary==3.3.9
 pypdf==7.1.1
 reportlab==5.1.0
 sqlparse==0.6.1
+whitenoise==6.12.0
